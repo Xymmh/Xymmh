@@ -1,4 +1,4 @@
-## Hi, I'm Qialun Wang 👋 
+## Hi, I'm Qialun Wang
  
 <p>
   <code>🎓 MSc · Nanyang Technological University</code>
