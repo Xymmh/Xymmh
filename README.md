@@ -1,8 +1,8 @@
 ## Hi, I'm Qialun Wang
  
 <p>
-  <code>MSc · Nanyang Technological University</code>
-  <code>BEng · Beijing University of Technology</code>
+  <code>EEE MSc · Nanyang Technological University</code>
+  <code>EIE BEng · Beijing University of Technology</code>
 </p>
  
 ### About Me
